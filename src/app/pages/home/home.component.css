@@ -1,0 +1,19 @@
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: white;
+}
+.banner button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: white;
+    color: #007bff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.banner button:hover {
+    background-color: #f0f0f0;
+}

@@ -1,0 +1,81 @@
+<div style="
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+  font-family: Poppins, Arial, sans-serif;
+">
+
+  <!-- Titre -->
+  <h2 style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #2d2d2d;
+    text-align: center;
+    margin-bottom: 25px;
+  ">
+    {{ product.name }}
+  </h2>
+
+  <!-- Image -->
+  <div style="text-align: center;">
+    <img 
+      [src]="product.img" 
+      [alt]="product.name"
+      style="
+        width: 70%;
+        max-height: 350px;
+        object-fit: contain;
+        border-radius: 12px;
+        margin-bottom: 25px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      "
+    >
+  </div>
+
+  <!-- Description -->
+  <p style="
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: center;
+  ">
+    {{ product.desc }}
+  </p>
+
+  <!-- Prix -->
+  <p style="
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #091625;
+  ">
+    Prix : {{ product.price }} TND
+  </p>
+
+  <!-- Bouton Acheter -->
+  <div style="text-align: center;">
+    <button 
+      (click)="buyProduct()"
+      style="
+        background: #d20000;
+        color: white;
+        padding: 14px 28px;
+        border: none;
+        border-radius: 10px;
+        font-size: 17px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+      "
+      onmouseover="this.style.background='#1f8a39'"
+      onmouseout="this.style.background='#28a745'">
+      Acheter
+    </button>
+  </div>
+
+</div>

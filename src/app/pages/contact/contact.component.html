@@ -1,0 +1,92 @@
+<div style="
+    max-width: 700px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    font-family: Poppins, Arial, sans-serif;
+">
+    
+    <h2 style="
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #2d2d2d;
+  ">
+    Contactez-nous
+  </h2>
+
+  <form #contactForm="ngForm" (ngSubmit)="submitForm(contactForm)" style="
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  ">
+
+    <input 
+      type="text" 
+      name="name" 
+      ngModel 
+      placeholder="Nom complet" 
+      required
+      style="
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #dcdcdc;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: 0.2s;
+      "
+    />
+
+    <input 
+      type="email" 
+      name="email" 
+      ngModel 
+      placeholder="Adresse e-mail"
+      required
+      style="
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #dcdcdc;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: 0.2s;
+      "
+    />
+
+    <textarea 
+      name="message" 
+      ngModel 
+      placeholder="Votre message..."
+      required
+      style="
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #dcdcdc;
+        border-radius: 8px;
+        min-height: 140px;
+        font-size: 16px;
+        resize: vertical;
+        transition: 0.2s;
+        "
+    ></textarea>
+
+    <button type="submit" style="
+        background: #ff00bf;
+        color: white;
+        border: none;
+        padding: 14px;
+        border-radius: 8px;
+        font-size: 17px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    ">
+        Envoyer
+    </button>
+
+    </form>
+
+</div>

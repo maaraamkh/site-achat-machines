@@ -1,0 +1,25 @@
+.product-detail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px;
+}
+.product-detail img {
+    width: 300px;
+    border-radius: 8px;
+}
+.product-detail .details {
+    max-width: 400px;
+}
+.product-detail button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.product-detail button:hover {
+    background-color: #0056b3;
+}
